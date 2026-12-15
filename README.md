@@ -10,6 +10,21 @@ Trading Curve is a professional charting platform for crypto traders. For this h
 
 ---
 
+## Try it (no setup needed)
+
+The full app is live, so judges can run everything in the browser. No account, wallet or API key is needed to look around.
+
+1. Open **[app.tradingcurve.com/chart](https://app.tradingcurve.com/chart)**.
+2. Press **Ctrl+K** (or **/**) and type a Solana token such as `bonk` or `wif`, or paste any token contract or pool address. Pick a pool from the results: it opens as a chart with live candles.
+3. Next to the name in the legend, tap **Info** to open the token card with the checks before you buy.
+4. Tap **Swap** to open **The Curve Swap** (Jupiter). Connecting a wallet is optional; you sign in your own wallet and Trading Curve never holds funds.
+5. Open the **Solana DEX screener** at **[app.tradingcurve.com/chart?screener=dex](https://app.tradingcurve.com/chart?screener=dex)** (trending, new and top volume pools, plus the new pool radar).
+6. To try **Sign in with Phantom**, use the Phantom button on the login page.
+
+This repository is an excerpt of a closed source product, so it does not build on its own; the live app above is the way to run it.
+
+---
+
 ## What we built
 
 | Feature | What it does |
